@@ -1,0 +1,6 @@
+id: magicmenu
+name: MagicMenu
+main: net.onebeastchris.extension.magicmenu.MagicMenu
+api: 2.8.0
+version: 1.0.4
+authors: [onebeastchris]
